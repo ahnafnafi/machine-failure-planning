@@ -1,0 +1,49 @@
+{
+  "train_engines": 100,
+  "life_median": 199.0,
+  "life_min": 128,
+  "life_max": 362,
+  "test": {
+    "Age only": {
+      "avg_error_cycles": 25.183454486203903,
+      "rmse": 31.14458677815647,
+      "avg_error_if_under_50_left": 31.49202970552542,
+      "too_optimistic_by_20plus": 29
+    },
+    "Sensors": {
+      "avg_error_cycles": 8.93380343521731,
+      "rmse": 12.378181176152296,
+      "avg_error_if_under_50_left": 3.63221741500268,
+      "too_optimistic_by_20plus": 5
+    }
+  },
+  "n_under_50": 30,
+  "range90_coverage": 0.89,
+  "rules": {
+    "Run to failure": {
+      "cost_per_1000_cycles": 24.23160933015919,
+      "breakdowns_pct": 100.0,
+      "life_used_pct": 100.0
+    },
+    "Fixed schedule": {
+      "cost_per_1000_cycles": 8.341598627380325,
+      "breakdowns_pct": 3.16,
+      "life_used_pct": 68.20095255209287
+    },
+    "Sensor rule": {
+      "cost_per_1000_cycles": 5.3310363142794195,
+      "breakdowns_pct": 1.32,
+      "life_used_pct": 95.436887087088
+    }
+  },
+  "typical_settings": {
+    "service_at_cycle": 134.0,
+    "service_when_predicted_left": 10.0
+  },
+  "saving_vs_schedule_by_failure_cost": {
+    "2": 28.086952136935917,
+    "5": 34.445453762363066,
+    "10": 35.86480708541179,
+    "20": 35.86480708541179
+  }
+}
